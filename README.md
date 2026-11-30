@@ -7,10 +7,20 @@
 ![Privacy](https://img.shields.io/badge/URL%20processing-Offline-1B4332)
 ![Status](https://img.shields.io/badge/Status-Experimental-orange)
 
+## Download APK
+
+[![Download APK](https://img.shields.io/badge/Download-APK-2EA44F?style=for-the-badge&logo=android)](https://github.com/sphoorthi1979/cleanlink-keyboard/releases/download/v0.1.0/CleanLink-v0.1.0.apk)
+
+- Version: v0.1.0
+- Requirements: Android 13 or above
+- Status: Experimental pre-release
+- File size: 12.76 MB
+
 CleanLink Keyboard is a privacy-focused Android keyboard that detects URLs containing common tracking parameters and suggests a cleaner version before you share them.
 
 Built with Kotlin and Android's `InputMethodService`, CleanLink processes links locally on the device without requiring a backend, API key, or internet connection for URL cleaning.
 
+  
 ## Why CleanLink?
 
 Links shared from websites, social media, and advertisements often contain additional parameters used for marketing attribution and tracking. These parameters can make URLs longer and may disclose information about where a link came from.
@@ -271,3 +281,4 @@ CleanLink Keyboard is intended to be an open-source project. A license has not y
 Built with Kotlin, with privacy and simplicity in mind.
 
 **CleanLink Keyboard — Clean links. Share privately.**
+
