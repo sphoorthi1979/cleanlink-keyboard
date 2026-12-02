@@ -64,4 +64,58 @@ class LinkCleanerTest {
 
         assertEquals(expected, LinkCleaner.clean(input))
     }
+    @Test
+    fun removesLinkedInTracking() {
+        val input =
+            "https://www.linkedin.com/posts/demo?utm_source=share&rcm=test"
+
+        val expected =
+            "https://www.linkedin.com/posts/demo"
+
+        assertEquals(expected, LinkCleaner.clean(input))
+    }
+
+    @Test
+    fun preservesRcmOnOtherWebsites() {
+        val input = "https://example.com/product?rcm=123"
+
+        assertEquals(input, LinkCleaner.clean(input))
+    }
+    @Test
+    fun removesYouTubeShortLinkTracking() {
+        val input = "https://youtu.be/dQw4w9WgXc?si=test123"
+        val expected = "https://youtu.be/dQw4w9WgXc"
+
+        assertEquals(expected, LinkCleaner.clean(input))
+    }
+
+    @Test
+    fun removesYouTubeTracking() {
+        val input = "https://www.youtube.com/watch?v=123&si=test123"
+        val expected = "https://www.youtube.com/watch?v=123"
+
+        assertEquals(expected, LinkCleaner.clean(input))
+    }
+
+    @Test
+    fun removesInstagramTracking() {
+        val input = "https://www.instagram.com/p/ABC123/?igsh=test123"
+        val expected = "https://www.instagram.com/p/ABC123/"
+
+        assertEquals(expected, LinkCleaner.clean(input))
+    }
+
+    @Test
+    fun preservesParametersOnOtherWebsites() {
+        val input = "https://example.com?id=42&si=123&igsh=456"
+
+        assertEquals(input, LinkCleaner.clean(input))
+    }
+
+    @Test
+    fun preservesParametersOnLookalikeDomains() {
+        val input = "https://fakeyoutube.com/watch?si=123"
+
+        assertEquals(input, LinkCleaner.clean(input))
+    }
 }

@@ -231,7 +231,7 @@ class MainActivity : AppCompatActivity() {
         // Footer
         layout.addView(
             label(
-                "CleanLink Keyboard · v0.1.0",
+                "CleanLink Keyboard · v0.2.0",
                 13f,
                 greyColor
             ).apply {

@@ -9,18 +9,31 @@
 
 ## Download APK
 
-[![Download APK](https://img.shields.io/badge/Download-APK-2EA44F?style=for-the-badge&logo=android)](https://github.com/sphoorthi1979/cleanlink-keyboard/releases/download/v0.1.0/CleanLink-v0.1.0.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-brightgreen)](https://github.com/sphoorthi1979/cleanlink-keyboard/releases)
 
-- Version: v0.1.0
+- Version: v0.2.0 (upcoming release)
 - Requirements: Android 13 or above
 - Status: Experimental pre-release
-- File size: 12.76 MB
+
+Download the APK from GitHub Releases once published.
 
 CleanLink Keyboard is a privacy-focused Android keyboard that detects URLs containing common tracking parameters and suggests a cleaner version before you share them.
 
 Built with Kotlin and Android's `InputMethodService`, CleanLink processes links locally on the device without requiring a backend, API key, or internet connection for URL cleaning.
 
-  
+## What's New in v0.2.0
+
+- Added LinkedIn `rcm` tracking parameter removal.
+- Added YouTube `si` tracking parameter removal.
+- Added Instagram `igsh` tracking parameter removal.
+- Expanded support from 11 to 14 tracking parameter names.
+- Added domain-specific URL cleaning rules.
+- Preserved unrelated URL parameters on other websites.
+- All 15 automated unit tests passed.
+- Tested on an Android emulator and a physical Android 13 device.
+- Verified offline URL cleaning.
+
+This is an experimental release intended for testing and feedback.  
 ## Why CleanLink?
 
 Links shared from websites, social media, and advertisements often contain additional parameters used for marketing attribution and tracking. These parameters can make URLs longer and may disclose information about where a link came from.
