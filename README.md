@@ -9,13 +9,15 @@
 
 ## Download APK
 
-[![Download APK](https://img.shields.io/badge/Download-APK-brightgreen)](https://github.com/sphoorthi1979/cleanlink-keyboard/releases)
+[![Download APK](https://img.shields.io/badge/Download-v0.2.0-brightgreen)](https://github.com/sphoorthi1979/cleanlink-keyboard/releases/tag/v0.2.0)
 
-- Version: v0.2.0 (upcoming release)
+- Version: v0.2.0
 - Requirements: Android 13 or above
 - Status: Experimental pre-release
 
-Download the APK from GitHub Releases once published.
+Download the APK from GitHub Releases.
+
+
 
 CleanLink Keyboard is a privacy-focused Android keyboard that detects URLs containing common tracking parameters and suggests a cleaner version before you share them.
 
